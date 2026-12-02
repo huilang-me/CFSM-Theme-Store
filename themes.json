@@ -258,6 +258,24 @@
       "url": "https://github.com/sbich665/CFSMonond",
       "branch": "dist",
       "author": "sbich665"
+    },
+    {
+      "id": "glyphscape",
+      "title": "字景 · Glyphscape",
+      "cover": "https://raw.githubusercontent.com/Sa3ura/cfsm-theme-glyphscape/main/docs/screenshots/home-pond-light.png",
+      "tags": [
+        "ASCII",
+        "Koi",
+        "Globe",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "字符场景状态页主题，页首可切换锦鲤池塘 / 幽灵鬼域，搭配点阵地球仪。首页延迟支持色块、曲线、数值三种样式，卡片与表格两种视图，CNY / USD 双币种成本折算，简繁英三语界面与深浅配色。",
+        "en": "An ASCII-scene status theme with a switchable koi pond or ghost realm header and a dot-matrix globe. Homepage latency as blocks, charts or values, card and table views, cost in CNY and USD, Simplified Chinese, Traditional Chinese and English, light and dark appearance."
+      },
+      "url": "https://github.com/Sa3ura/cfsm-theme-glyphscape",
+      "branch": "dist",
+      "author": "Sa3ura"
     }
   ]
 }
