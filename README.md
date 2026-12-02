@@ -29,6 +29,7 @@ CF-Server-Monitor 是一个基于 Cloudflare Workers、D1 和 Durable Objects �
 - [提交主题](#提交主题)
 - [themes.json 字段](#themesjson-字段)
 - [版本获取](#版本获取)
+- [Star 数同步](#star-数同步)
 - [主题开发要求](#主题开发要求)
 - [常见问题](#常见问题)
 - [免责声明](#免责声明)
@@ -58,6 +59,11 @@ flowchart LR
 ```
 CFSM-Theme-Store/
 ├── themes.json              # 主题清单，Worker 读取的唯一入口
+├── scripts/
+│   └── update-stars.sh      # 批量查询 GitHub Star 数并回写清单
+├── .github/
+│   └── workflows/
+│       └── update-stars.yml # 每日定时同步 Star 数
 └── LICENSE
 ```
 
@@ -92,6 +98,7 @@ CFSM-Theme-Store/
 | `url`         | 是  | 主题 GitHub 仓库地址，必须是 `https://github.com/<owner>/<repo>` 形式           |
 | `branch`      | 是  | 存放构建产物的分支名，如 `build`、`dist`                                         |
 | `author`      | 否  | 作者名，展示为 `by <author>`                                              |
+| `stars`       | 否  | GitHub Star 数，由定时任务自动写入，提交主题时无需填写                                      |
 
 示例：
 
@@ -128,6 +135,15 @@ CFSM-Theme-Store/
 - 浏览器必须能访问 `api.github.com`，请求超时为 8 秒，失败时会提示检查网络或更换节点。
 - `branch` 必须是包含构建产物的分支，否则拉到的是源码提交，反代出的 `index.html` 与 `assets/` 无法正常渲染。
 - 未登录 GitHub API 时受匿名速率限制（按 IP 计算），同一网络下频繁加载版本可能被临时限流。
+
+## Star 数同步
+
+每个主题的 `stars` 字段由 GitHub Actions 自动维护，提交主题时无需填写：
+
+- `.github/workflows/update-stars.yml` 每天 UTC 00:00（北京时间 08:00）运行，也可在 Actions 页面手动触发。
+- `scripts/update-stars.sh` 用 GraphQL 把全部仓库合并成一次请求，批量读取 `stargazerCount` 后写回 `themes.json`。
+- 只有 Star 数变化时才提交；单个仓库查询失败（如被删除或改名）会保留原有数值，不会清空。
+- 任务使用仓库自带的 `GITHUB_TOKEN`，需在 Settings → Actions → General → Workflow permissions 开启 Read and write permissions。
 
 ## 主题开发要求
 
