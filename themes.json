@@ -16,7 +16,7 @@
       "url": "https://github.com/Tokinx/cf-server-monitor-theme-emerald",
       "branch": "build",
       "author": "Tokinx",
-      "stars": 32
+      "stars": 33
     },
     {
       "id": "pulse",
@@ -52,7 +52,7 @@
       "url": "https://github.com/volcano-1025/CFSM-Theme-LuminaPlus",
       "branch": "dist",
       "author": "volcano-1025",
-      "stars": 38
+      "stars": 39
     },
     {
       "id": "horizon",
@@ -163,7 +163,7 @@
       "url": "https://github.com/WAOR/CFSM-SAO",
       "branch": "dist",
       "author": "WAOR",
-      "stars": 14
+      "stars": 15
     },
     {
       "id": "anotherluminaplus",
@@ -336,7 +336,7 @@
       "url": "https://github.com/Sa3ura/cfsm-theme-glyphscape",
       "branch": "dist",
       "author": "Sa3ura",
-      "stars": 26
+      "stars": 43
     }
   ]
 }
