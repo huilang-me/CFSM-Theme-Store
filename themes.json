@@ -70,7 +70,7 @@
       "url": "https://github.com/akasls/Horizon-CF-Server-Monitor",
       "branch": "build",
       "author": "akasls",
-      "stars": 8
+      "stars": 9
     },
     {
       "id": "junimo",
@@ -163,7 +163,7 @@
       "url": "https://github.com/WAOR/CFSM-SAO",
       "branch": "dist",
       "author": "WAOR",
-      "stars": 17
+      "stars": 18
     },
     {
       "id": "anotherluminaplus",
@@ -298,7 +298,7 @@
       "url": "https://github.com/tanpengsccd/cf-server-monitor-theme-emerald-light",
       "branch": "dist",
       "author": "tanpengsccd",
-      "stars": 0
+      "stars": 1
     },
     {
       "id": "cfsmonond",
@@ -336,7 +336,7 @@
       "url": "https://github.com/Sa3ura/cfsm-theme-glyphscape",
       "branch": "dist",
       "author": "Sa3ura",
-      "stars": 49
+      "stars": 52
     }
   ]
 }
