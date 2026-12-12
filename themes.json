@@ -52,7 +52,7 @@
       "url": "https://github.com/volcano-1025/CFSM-Theme-LuminaPlus",
       "branch": "dist",
       "author": "volcano-1025",
-      "stars": 41
+      "stars": 42
     },
     {
       "id": "horizon",
@@ -182,7 +182,7 @@
       "url": "https://github.com/Vegas7/CFSM-Theme-AnotherLuminaPlus",
       "branch": "dist",
       "author": "Vegas7",
-      "stars": 5
+      "stars": 6
     },
     {
       "id": "hahaha",
@@ -353,7 +353,8 @@
       },
       "url": "https://github.com/sanqixy-sudo/cf-server-monitor-theme-timefall",
       "branch": "dist",
-      "author": "sanqixy-sudo"
+      "author": "sanqixy-sudo",
+      "stars": 3
     }
   ]
 }
