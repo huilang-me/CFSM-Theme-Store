@@ -348,8 +348,8 @@
         "Music"
       ],
       "description": {
-        "zh-CN": "晴雨双景、可缩放的世界点阵地图与实时吞吐山脊。支持离线城市匹配、三网延迟与丢包、历史图表、音乐控台和移动端布局。",
-        "en": "Weather scenes, a zoomable dot map and live traffic ridges. Includes offline city matching, latency and packet loss, history charts, music controls and a mobile layout."
+        "zh-CN": "《死亡搁浅》风格的沉浸式监控主题。晴雨双景、可缩放的全球点阵地图与实时吞吐山脊。支持离线城市匹配、三网延迟与丢包、历史图表、音乐控台和移动端布局。",
+        "en": "A Death Stranding–inspired monitoring theme with rain and clear skies, a zoomable dot map and live traffic ridges. Includes offline city matching, latency and packet loss, history charts, music controls and a mobile layout."
       },
       "url": "https://github.com/sanqixy-sudo/cf-server-monitor-theme-timefall",
       "branch": "dist",
