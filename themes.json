@@ -392,6 +392,24 @@
       "branch": "dist",
       "author": "cloud-mk",
       "stars": 0
+    },
+    {
+      "id": "not-nezha",
+      "title": "Not Nezha",
+      "cover": "https://raw.githubusercontent.com/x1BF52/cfsm-theme-not-nezha/master/docs/preview.png",
+      "tags": [
+        "Not Nezha",
+        "Minimal",
+        "React",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "长得像哪吒，但真的不是哪吒。极简、克制、可靠的 React 19 监控主题，默认双栏极简横条，支持卡片/环形/表格四视图、8 路探测丢包前置、完整硬件详情展开、多币种剩余价值与统一 WebSocket 实时同步。",
+        "en": "Looks like Nezha, but really Not Nezha. A minimal, calm React 19 theme featuring a two-column compact list alongside card/ring/table views, 8-probe latency & loss indicators, full hardware details, multi-currency valuation and throttled realtime WebSocket."
+      },
+      "url": "https://github.com/x1BF52/cfsm-theme-not-nezha",
+      "branch": "build",
+      "author": "x1BF52"
     }
   ]
 }
