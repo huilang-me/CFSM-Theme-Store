@@ -170,14 +170,14 @@
       "title": "AnotherLuminaPlus",
       "cover": "https://raw.githubusercontent.com/Vegas7/CFSM-Theme-AnotherLuminaPlus/main/docs/preview.png",
       "tags": [
-        "AnotherLuminaPlus",
+        "Lumina",
+        "Apple",
         "Cards",
-        "Realtime",
-        "Charts"
+        "Lines"
       ],
       "description": {
-        "zh-CN": "基于 LuminaPlus 二次修改的卡片式主题。四种卡片视图，流量按当前计费周期显示；详情页负载与 Ping 同页展示，仿哪吒监控样式丢包图：延迟与丢包合并在一张图里，可点选线路单独查看。",
-        "en": "A card-based theme forked from LuminaPlus. Four card layouts with per-billing-cycle traffic; the detail page shows load and ping together, with a Nezha-style loss chart that combines latency and packet loss in one view and lets you focus on individual lines."
+        "zh-CN": "基于 LuminaPlus/SAO 二次修改的Apple风格主题。样式扁平化、精简化，并添加了一些动画过渡效果。代码精简并对响应速度进行了优化。",
+        "en": "An Apple-style theme based on a modified version of LuminaPlus/SAO. It features a flat, streamlined design, incorporates various animation transitions, and includes optimized, lightweight code for improved responsiveness."
       },
       "url": "https://github.com/Vegas7/CFSM-Theme-AnotherLuminaPlus",
       "branch": "dist",
