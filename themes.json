@@ -336,7 +336,7 @@
       "url": "https://github.com/Sa3ura/cfsm-theme-glyphscape",
       "branch": "dist",
       "author": "Sa3ura",
-      "stars": 57
+      "stars": 58
     },
     {
       "id": "timefall",
@@ -409,7 +409,8 @@
       },
       "url": "https://github.com/x1BF52/cfsm-theme-not-nezha",
       "branch": "build",
-      "author": "x1BF52"
+      "author": "x1BF52",
+      "stars": 1
     }
   ]
 }
