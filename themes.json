@@ -411,6 +411,24 @@
       "branch": "build",
       "author": "x1BF52",
       "stars": 1
+    },
+    {
+      "id": "terminator",
+      "title": "Terminator · 晨昏线",
+      "cover": "https://raw.githubusercontent.com/ShumTin/CFSM-Theme-Terminator/main/docs/preview/globe.png",
+      "tags": [
+        "Globe",
+        "Map",
+        "Ping",
+        "Vue 3"
+      ],
+      "description": {
+        "zh-CN": "转动地球或切换到世界地图，查看节点状态，对比不同线路的延迟和丢包。",
+        "en": "Map your servers and compare latency and packet loss."
+      },
+      "url": "https://github.com/ShumTin/CFSM-Theme-Terminator",
+      "branch": "dist",
+      "author": "ShumTin"
     }
   ]
 }
