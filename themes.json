@@ -525,6 +525,25 @@
       "branch": "dist",
       "author": "allonmymind",
       "stars": 0
+    },
+    {
+      "id": "niwatori",
+      "title": "NIWATORI",
+      "cover": "https://raw.githubusercontent.com/akanotanin/cfsm-theme-niwatori/main/preview-cover.png",
+      "tags": [
+        "Niwatori",
+        "3D",
+        "Farm",
+        "Game",
+        "Realtime"
+      ],
+      "description": {
+        "zh-CN": "3D 小鸡农场风格的 CF-Server-Monitor 主题。每台在线服务器是一只探针鸡，每条有数据的探测线路是一只网站鸡，超阈值或网络最差会变成暴躁鸡；随包 41 件 GLB 模型与四季 / 圣诞 / 昼夜 / 天气 / WebAudio 音效，探针列表与节点详情含资源与多线路延迟图表，WebSocket 实时更新，支持私有站、Turnstile、10 项登录站长主题设置与无 WebGL2 纯列表降级。",
+        "en": "A playable 3D chicken-farm CF-Server-Monitor theme: each online server is a probe chicken and each data-carrying probe route is a web chicken, with angry chickens for high load or poor network. Bundles 41 GLB models plus seasons, Christmas, day/night, weather and WebAudio sound; probe list and node detail with resource and multi-route latency charts; realtime WebSocket updates, private-site and Turnstile support, ten admin theme settings and a list-only fallback without WebGL2."
+      },
+      "url": "https://github.com/akanotanin/cfsm-theme-niwatori",
+      "branch": "build",
+      "author": "akanotanin"
     }
   ]
 }
